@@ -1,0 +1,30 @@
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+
+.container{
+    border: 1px solid grey;
+    border-radius: 10px;
+    max-width: 1200px;
+    display: flex;
+    justify-self: center;
+    flex-direction: column;
+    margin: 40px;
+    padding: 20px;
+}
+
+.input-group{
+    background-color: lightgray;
+    padding: 10px;
+    margin: 5px;
+}
+button{
+    cursor: pointer;
+    background-color: green;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    padding: 2px;
+}
